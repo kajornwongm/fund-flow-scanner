@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:20:45.456942Z",
+  "generated_at": "2026-12-18T01:28:42.512039Z",
   "universe": {
     "country": {
       "South Korea": {
@@ -14,12 +14,12 @@
         "score_prev": NaN,
         "score_delta": NaN,
         "classification": "neutral",
-        "total_flow_bn": 1.32,
-        "flow_1w_bn": 0.38,
-        "flow_4w_bn": -2.84,
+        "total_flow_bn": 0.73,
+        "flow_1w_bn": 0.64,
+        "flow_4w_bn": -1.89,
         "price_ret_1m": NaN,
         "weekly_series": [
-          -0.27,
+          -0.36,
           -1.36,
           5.95,
           -0.18,
@@ -30,7 +30,7 @@
           0.2,
           -1.82,
           -2.42,
-          0.44
+          0.77
         ]
       },
       "Japan": {
@@ -45,12 +45,12 @@
         "score_prev": NaN,
         "score_delta": NaN,
         "classification": "neutral",
-        "total_flow_bn": 0.41,
-        "flow_1w_bn": -0.22,
-        "flow_4w_bn": -0.5,
+        "total_flow_bn": 0.74,
+        "flow_1w_bn": -0.4,
+        "flow_4w_bn": -0.77,
         "price_ret_1m": NaN,
         "weekly_series": [
-          0.76,
+          0.83,
           -0.17,
           -0.24,
           -0.2,
@@ -61,7 +61,7 @@
           -0.2,
           -0.2,
           -0.4,
-          -0.18
+          -0.3
         ]
       },
       "India": {
@@ -76,12 +76,12 @@
         "score_prev": NaN,
         "score_delta": NaN,
         "classification": "neutral",
-        "total_flow_bn": 0.51,
-        "flow_1w_bn": -0.15,
-        "flow_4w_bn": -0.78,
+        "total_flow_bn": 0.28,
+        "flow_1w_bn": -0.21,
+        "flow_4w_bn": -0.74,
         "price_ret_1m": NaN,
         "weekly_series": [
-          -0.07,
+          -0.09,
           -0.03,
           0.66,
           0.07,
@@ -92,7 +92,7 @@
           0.21,
           -0.52,
           -0.41,
-          -0.1
+          -0.19
         ]
       },
       "Taiwan": {
@@ -106,12 +106,12 @@
         "score_prev": NaN,
         "score_delta": NaN,
         "classification": "neutral",
-        "total_flow_bn": 5.27,
-        "flow_1w_bn": -0.53,
-        "flow_4w_bn": -0.26,
+        "total_flow_bn": 5.12,
+        "flow_1w_bn": -0.45,
+        "flow_4w_bn": -0.33,
         "price_ret_1m": NaN,
         "weekly_series": [
-          -0.15,
+          -0.16,
           0.11,
           0.49,
           -0.36,
@@ -122,7 +122,7 @@
           1.86,
           -1.34,
           -1.47,
-          -0.02
+          -0.15
         ]
       },
       "Germany": {
@@ -137,11 +137,11 @@
         "score_delta": NaN,
         "classification": "neutral",
         "total_flow_bn": 0.21,
-        "flow_1w_bn": 0.16,
-        "flow_4w_bn": -0.2,
+        "flow_1w_bn": 0.15,
+        "flow_4w_bn": -0.18,
         "price_ret_1m": NaN,
         "weekly_series": [
-          -0.02,
+          -0.03,
           0.08,
           -0.05,
           -0.05,
@@ -152,7 +152,7 @@
           -0.1,
           -0.14,
           -0.09,
-          0.16
+          0.15
         ]
       },
       "Vietnam": {
@@ -166,12 +166,12 @@
         "score_prev": NaN,
         "score_delta": NaN,
         "classification": "neutral",
-        "total_flow_bn": -0.05,
-        "flow_1w_bn": -0.01,
-        "flow_4w_bn": -0.03,
+        "total_flow_bn": -0.04,
+        "flow_1w_bn": 0.0,
+        "flow_4w_bn": -0.02,
         "price_ret_1m": NaN,
         "weekly_series": [
-          -0.01,
+          0.0,
           -0.02,
           0.0,
           0.0,
@@ -182,7 +182,7 @@
           0.0,
           -0.01,
           -0.01,
-          -0.01
+          0.0
         ]
       },
       "Brazil": {
@@ -196,9 +196,9 @@
         "score_prev": NaN,
         "score_delta": NaN,
         "classification": "neutral",
-        "total_flow_bn": 5.55,
-        "flow_1w_bn": -1.16,
-        "flow_4w_bn": -2.58,
+        "total_flow_bn": 5.26,
+        "flow_1w_bn": -1.38,
+        "flow_4w_bn": -2.19,
         "price_ret_1m": NaN,
         "weekly_series": [
           1.81,
@@ -212,7 +212,7 @@
           1.2,
           -0.66,
           -1.29,
-          -0.43
+          -0.83
         ]
       },
       "Saudi Arabia": {
@@ -227,7 +227,7 @@
         "score_delta": NaN,
         "classification": "neutral",
         "total_flow_bn": 0.14,
-        "flow_1w_bn": 0.05,
+        "flow_1w_bn": 0.04,
         "flow_4w_bn": 0.02,
         "price_ret_1m": NaN,
         "weekly_series": [
@@ -242,7 +242,7 @@
           -0.01,
           -0.02,
           -0.04,
-          0.05
+          0.06
         ]
       }
     },
@@ -259,12 +259,12 @@
         "score_prev": NaN,
         "score_delta": NaN,
         "classification": "neutral",
-        "total_flow_bn": 13.45,
-        "flow_1w_bn": -1.89,
-        "flow_4w_bn": -3.19,
+        "total_flow_bn": 13.07,
+        "flow_1w_bn": -2.33,
+        "flow_4w_bn": -3.47,
         "price_ret_1m": NaN,
         "weekly_series": [
-          1.91,
+          1.85,
           -0.5,
           3.13,
           0.84,
@@ -275,7 +275,7 @@
           -0.04,
           -4.23,
           -3.23,
-          -1.52
+          -1.74
         ]
       },
       "Defense": {
@@ -290,12 +290,12 @@
         "score_prev": NaN,
         "score_delta": NaN,
         "classification": "neutral",
-        "total_flow_bn": -0.1,
-        "flow_1w_bn": 0.12,
-        "flow_4w_bn": -0.55,
+        "total_flow_bn": -0.3,
+        "flow_1w_bn": -0.09,
+        "flow_4w_bn": -0.46,
         "price_ret_1m": NaN,
         "weekly_series": [
-          -0.06,
+          -0.08,
           -0.1,
           0.47,
           0.22,
@@ -306,7 +306,7 @@
           -0.24,
           -0.23,
           0.06,
-          -0.06
+          -0.07
         ]
       },
       "Energy": {
@@ -321,12 +321,12 @@
         "score_prev": NaN,
         "score_delta": NaN,
         "classification": "neutral",
-        "total_flow_bn": 1.07,
-        "flow_1w_bn": 3.45,
-        "flow_4w_bn": -1.63,
+        "total_flow_bn": -0.48,
+        "flow_1w_bn": 3.14,
+        "flow_4w_bn": -2.86,
         "price_ret_1m": NaN,
         "weekly_series": [
-          -0.58,
+          -0.74,
           -0.82,
           -1.72,
           0.95,
@@ -337,7 +337,7 @@
           -2.19,
           -3.06,
           0.84,
-          1.42
+          1.28
         ]
       },
       "Nat. Resources": {
@@ -352,12 +352,12 @@
         "score_prev": NaN,
         "score_delta": NaN,
         "classification": "neutral",
-        "total_flow_bn": 0.12,
-        "flow_1w_bn": 0.21,
-        "flow_4w_bn": 0.06,
+        "total_flow_bn": 0.22,
+        "flow_1w_bn": 0.3,
+        "flow_4w_bn": 0.19,
         "price_ret_1m": NaN,
         "weekly_series": [
-          -0.01,
+          -0.02,
           -0.26,
           0.33,
           0.02,
@@ -368,7 +368,7 @@
           -0.01,
           -0.15,
           0.16,
-          0.02
+          0.16
         ]
       },
       "Healthcare": {
@@ -383,12 +383,12 @@
         "score_prev": NaN,
         "score_delta": NaN,
         "classification": "neutral",
-        "total_flow_bn": 6.81,
-        "flow_1w_bn": -0.51,
-        "flow_4w_bn": 0.08,
+        "total_flow_bn": 6.52,
+        "flow_1w_bn": 0.13,
+        "flow_4w_bn": -1.12,
         "price_ret_1m": NaN,
         "weekly_series": [
-          0.8,
+          0.73,
           0.32,
           0.96,
           -0.41,
@@ -399,7 +399,7 @@
           -1.17,
           -0.84,
           -1.6,
-          0.3
+          0.48
         ]
       },
       "Financials": {
@@ -414,12 +414,12 @@
         "score_prev": NaN,
         "score_delta": NaN,
         "classification": "neutral",
-        "total_flow_bn": 6.49,
-        "flow_1w_bn": 3.08,
-        "flow_4w_bn": 3.88,
+        "total_flow_bn": 7.32,
+        "flow_1w_bn": 3.17,
+        "flow_4w_bn": 4.4,
         "price_ret_1m": NaN,
         "weekly_series": [
-          2.06,
+          1.99,
           -1.29,
           -0.03,
           -2.69,
@@ -428,9 +428,9 @@
           -1.9,
           5.05,
           -0.49,
-          -2.15,
+          -2.16,
           0.51,
-          2.37
+          3.05
         ]
       },
       "Industrials": {
@@ -445,12 +445,12 @@
         "score_prev": NaN,
         "score_delta": NaN,
         "classification": "neutral",
-        "total_flow_bn": 3.14,
-        "flow_1w_bn": 0.56,
-        "flow_4w_bn": 0.43,
+        "total_flow_bn": 3.54,
+        "flow_1w_bn": -0.09,
+        "flow_4w_bn": 0.74,
         "price_ret_1m": NaN,
         "weekly_series": [
-          -0.01,
+          0.02,
           -0.82,
           0.69,
           0.51,
@@ -461,7 +461,7 @@
           -0.09,
           -1.14,
           0.61,
-          -0.12
+          0.18
         ]
       },
       "Real Estate": {
@@ -476,12 +476,12 @@
         "score_prev": NaN,
         "score_delta": NaN,
         "classification": "neutral",
-        "total_flow_bn": 0.47,
-        "flow_1w_bn": -0.3,
-        "flow_4w_bn": -0.36,
+        "total_flow_bn": 0.26,
+        "flow_1w_bn": -0.33,
+        "flow_4w_bn": -0.26,
         "price_ret_1m": NaN,
         "weekly_series": [
-          0.96,
+          0.92,
           0.48,
           0.04,
           -0.25,
@@ -492,7 +492,7 @@
           0.02,
           -0.11,
           0.04,
-          -0.27
+          -0.33
         ]
       }
     },
@@ -510,12 +510,12 @@
         "score_prev": NaN,
         "score_delta": NaN,
         "classification": "neutral",
-        "total_flow_bn": 79.6,
-        "flow_1w_bn": 25.85,
-        "flow_4w_bn": 28.36,
+        "total_flow_bn": 82.92,
+        "flow_1w_bn": 27.37,
+        "flow_4w_bn": 40.37,
         "price_ret_1m": NaN,
         "weekly_series": [
-          -7.93,
+          -8.34,
           -56.89,
           -15.67,
           -12.71,
@@ -526,7 +526,7 @@
           11.48,
           -60.28,
           -18.36,
-          8.49
+          19.8
         ]
       },
       "Intl Equity": {
@@ -541,12 +541,12 @@
         "score_prev": NaN,
         "score_delta": NaN,
         "classification": "neutral",
-        "total_flow_bn": 9.03,
-        "flow_1w_bn": 0.92,
-        "flow_4w_bn": 4.97,
+        "total_flow_bn": 9.8,
+        "flow_1w_bn": 0.9,
+        "flow_4w_bn": 4.96,
         "price_ret_1m": NaN,
         "weekly_series": [
-          4.77,
+          4.74,
           -0.18,
           -2.1,
           -1.2,
@@ -557,7 +557,7 @@
           0.7,
           -0.89,
           0.3,
-          0.33
+          1.07
         ]
       },
       "EM Equity": {
@@ -573,12 +573,12 @@
         "score_prev": NaN,
         "score_delta": NaN,
         "classification": "neutral",
-        "total_flow_bn": 16.21,
-        "flow_1w_bn": 0.89,
-        "flow_4w_bn": 2.34,
+        "total_flow_bn": 15.03,
+        "flow_1w_bn": 0.09,
+        "flow_4w_bn": 3.04,
         "price_ret_1m": NaN,
         "weekly_series": [
-          0.07,
+          -0.17,
           -1.82,
           -0.51,
           0.1,
@@ -589,7 +589,7 @@
           2.45,
           -3.55,
           -0.14,
-          0.02
+          0.31
         ]
       },
       "Bond": {
@@ -605,12 +605,12 @@
         "score_prev": NaN,
         "score_delta": NaN,
         "classification": "neutral",
-        "total_flow_bn": 8.67,
-        "flow_1w_bn": 0.16,
-        "flow_4w_bn": 1.19,
+        "total_flow_bn": 7.14,
+        "flow_1w_bn": -0.34,
+        "flow_4w_bn": 1.58,
         "price_ret_1m": NaN,
         "weekly_series": [
-          5.61,
+          5.46,
           0.86,
           -0.49,
           -1.16,
@@ -621,7 +621,7 @@
           0.06,
           0.45,
           1.27,
-          -0.11
+          -0.17
         ]
       },
       "Gold": {
@@ -636,12 +636,12 @@
         "score_prev": NaN,
         "score_delta": NaN,
         "classification": "neutral",
-        "total_flow_bn": 0.64,
-        "flow_1w_bn": -5.05,
-        "flow_4w_bn": 1.55,
+        "total_flow_bn": 0.88,
+        "flow_1w_bn": -5.99,
+        "flow_4w_bn": -0.82,
         "price_ret_1m": NaN,
         "weekly_series": [
-          -0.27,
+          0.02,
           -2.78,
           -0.08,
           2.36,
@@ -652,7 +652,7 @@
           1.21,
           0.34,
           -3.39,
-          -3.36
+          -4.4
         ]
       },
       "Bitcoin ETF": {
@@ -667,12 +667,12 @@
         "score_prev": NaN,
         "score_delta": NaN,
         "classification": "neutral",
-        "total_flow_bn": 12.82,
-        "flow_1w_bn": -3.39,
-        "flow_4w_bn": 14.73,
+        "total_flow_bn": 15.67,
+        "flow_1w_bn": -3.27,
+        "flow_4w_bn": 13.82,
         "price_ret_1m": NaN,
         "weekly_series": [
-          -3.41,
+          -2.98,
           -1.94,
           -1.81,
           0.2,
@@ -683,7 +683,7 @@
           0.92,
           9.63,
           2.51,
-          -1.78
+          -2.28
         ]
       },
       "Money Market": {
@@ -698,9 +698,9 @@
         "score_prev": NaN,
         "score_delta": NaN,
         "classification": "neutral",
-        "total_flow_bn": 3.66,
-        "flow_1w_bn": -0.36,
-        "flow_4w_bn": 0.59,
+        "total_flow_bn": 3.45,
+        "flow_1w_bn": -0.6,
+        "flow_4w_bn": -0.25,
         "price_ret_1m": NaN,
         "weekly_series": [
           5.88,
@@ -714,7 +714,7 @@
           -0.45,
           0.15,
           -0.92,
-          -0.73
+          -1.01
         ]
       }
     },
@@ -732,12 +732,12 @@
         "score_prev": NaN,
         "score_delta": NaN,
         "classification": "neutral",
-        "total_flow_bn": 0.37,
-        "flow_1w_bn": -0.18,
-        "flow_4w_bn": -0.24,
+        "total_flow_bn": 0.36,
+        "flow_1w_bn": -0.11,
+        "flow_4w_bn": -0.23,
         "price_ret_1m": NaN,
         "weekly_series": [
-          0.07,
+          0.06,
           -0.04,
           0.21,
           0.22,
@@ -748,7 +748,7 @@
           0.02,
           -0.19,
           -0.26,
-          -0.09
+          -0.08
         ]
       },
       "Robotics": {
@@ -779,7 +779,7 @@
           0.0,
           -0.01,
           -0.01,
-          -0.01
+          0.0
         ]
       },
       "Clean Energy": {
@@ -794,12 +794,12 @@
         "score_prev": NaN,
         "score_delta": NaN,
         "classification": "neutral",
-        "total_flow_bn": -0.68,
-        "flow_1w_bn": 0.01,
-        "flow_4w_bn": -0.39,
+        "total_flow_bn": -0.62,
+        "flow_1w_bn": 0.04,
+        "flow_4w_bn": -0.33,
         "price_ret_1m": NaN,
         "weekly_series": [
-          -0.01,
+          0.0,
           -0.06,
           -0.06,
           -0.07,
@@ -810,7 +810,7 @@
           -0.14,
           -0.14,
           -0.07,
-          0.04
+          0.06
         ]
       },
       "Cybersecurity": {
@@ -825,9 +825,9 @@
         "score_prev": NaN,
         "score_delta": NaN,
         "classification": "neutral",
-        "total_flow_bn": 2.53,
+        "total_flow_bn": 2.48,
         "flow_1w_bn": -0.06,
-        "flow_4w_bn": 1.63,
+        "flow_4w_bn": 1.29,
         "price_ret_1m": NaN,
         "weekly_series": [
           0.14,
@@ -841,7 +841,7 @@
           -0.18,
           0.89,
           0.28,
-          -0.1
+          -0.09
         ]
       },
       "Fintech": {
@@ -858,7 +858,7 @@
         "classification": "neutral",
         "total_flow_bn": 0.06,
         "flow_1w_bn": -0.03,
-        "flow_4w_bn": 0.05,
+        "flow_4w_bn": 0.01,
         "price_ret_1m": NaN,
         "weekly_series": [
           0.0,
@@ -872,7 +872,7 @@
           0.01,
           0.02,
           0.0,
-          -0.01
+          -0.02
         ]
       }
     }
