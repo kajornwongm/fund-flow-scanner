@@ -1,0 +1,887 @@
+{
+  "generated_at": "2026-12-24T02:34:32.262301Z",
+  "universe": {
+    "country": {
+      "South Korea": {
+        "name": "South Korea",
+        "category": "country",
+        "flag": "\ud83c\uddf0\ud83c\uddf7",
+        "etfs": [
+          "EWY",
+          "FLKR"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": 1.36,
+        "flow_1w_bn": -0.34,
+        "flow_4w_bn": -4.91,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          -1.37,
+          5.95,
+          -0.18,
+          0.91,
+          2.53,
+          -1.97,
+          0.09,
+          0.2,
+          -1.82,
+          -2.42,
+          1.05,
+          -0.64
+        ]
+      },
+      "Japan": {
+        "name": "Japan",
+        "category": "country",
+        "flag": "\ud83c\uddef\ud83c\uddf5",
+        "etfs": [
+          "EWJ",
+          "DXJ"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": 0.5,
+        "flow_1w_bn": -0.31,
+        "flow_4w_bn": -1.46,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          -0.17,
+          -0.24,
+          -0.2,
+          0.16,
+          1.23,
+          -0.04,
+          0.17,
+          -0.2,
+          -0.2,
+          -0.4,
+          -0.34,
+          -0.27
+        ]
+      },
+      "India": {
+        "name": "India",
+        "category": "country",
+        "flag": "\ud83c\uddee\ud83c\uddf3",
+        "etfs": [
+          "INDA",
+          "EPI"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": 0.47,
+        "flow_1w_bn": 0.23,
+        "flow_4w_bn": -0.78,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          -0.03,
+          0.66,
+          0.07,
+          -0.08,
+          1.16,
+          -0.36,
+          -0.07,
+          0.21,
+          -0.52,
+          -0.41,
+          0.13,
+          -0.1
+        ]
+      },
+      "Taiwan": {
+        "name": "Taiwan",
+        "category": "country",
+        "flag": "\ud83c\uddf9\ud83c\uddfc",
+        "etfs": [
+          "EWT"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": 4.17,
+        "flow_1w_bn": -1.03,
+        "flow_4w_bn": -4.0,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          0.11,
+          0.49,
+          -0.36,
+          0.37,
+          2.44,
+          1.44,
+          0.98,
+          1.86,
+          -1.34,
+          -1.47,
+          -0.57,
+          -0.6
+        ]
+      },
+      "Germany": {
+        "name": "Germany",
+        "category": "country",
+        "flag": "\ud83c\udde9\ud83c\uddea",
+        "etfs": [
+          "EWG"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": 0.01,
+        "flow_1w_bn": -0.05,
+        "flow_4w_bn": -0.18,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          0.08,
+          -0.05,
+          -0.05,
+          -0.05,
+          -0.01,
+          0.47,
+          -0.08,
+          -0.1,
+          -0.14,
+          -0.09,
+          0.15,
+          -0.05
+        ]
+      },
+      "Vietnam": {
+        "name": "Vietnam",
+        "category": "country",
+        "flag": "\ud83c\uddfb\ud83c\uddf3",
+        "etfs": [
+          "VNM"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": -0.04,
+        "flow_1w_bn": -0.01,
+        "flow_4w_bn": -0.03,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          -0.02,
+          0.0,
+          0.0,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.0,
+          -0.01,
+          -0.01,
+          -0.01,
+          0.0
+        ]
+      },
+      "Brazil": {
+        "name": "Brazil",
+        "category": "country",
+        "flag": "\ud83c\udde7\ud83c\uddf7",
+        "etfs": [
+          "EWZ"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": 5.65,
+        "flow_1w_bn": -1.4,
+        "flow_4w_bn": -2.74,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          8.76,
+          0.39,
+          1.6,
+          7.8,
+          -4.14,
+          -5.54,
+          -2.95,
+          1.2,
+          -0.66,
+          -1.29,
+          -1.35,
+          -0.88
+        ]
+      },
+      "Saudi Arabia": {
+        "name": "Saudi Arabia",
+        "category": "country",
+        "flag": "\ud83c\uddf8\ud83c\udde6",
+        "etfs": [
+          "KSA"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": 0.09,
+        "flow_1w_bn": -0.03,
+        "flow_4w_bn": -0.04,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          0.01,
+          0.01,
+          0.04,
+          0.09,
+          0.0,
+          -0.04,
+          0.02,
+          -0.01,
+          -0.02,
+          -0.04,
+          0.04,
+          -0.02
+        ]
+      }
+    },
+    "sector": {
+      "Technology": {
+        "name": "Technology",
+        "category": "sector",
+        "flag": "\ud83d\udcbb",
+        "etfs": [
+          "XLK",
+          "VGT"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": 11.79,
+        "flow_1w_bn": -0.54,
+        "flow_4w_bn": -11.24,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          -0.54,
+          3.12,
+          0.84,
+          0.67,
+          8.47,
+          -0.65,
+          7.0,
+          -0.04,
+          -4.23,
+          -3.22,
+          -1.2,
+          -1.08
+        ]
+      },
+      "Defense": {
+        "name": "Defense",
+        "category": "sector",
+        "flag": "\ud83d\udee1",
+        "etfs": [
+          "XAR",
+          "ITA"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": -1.06,
+        "flow_1w_bn": 0.04,
+        "flow_4w_bn": -0.39,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          -0.12,
+          0.47,
+          0.22,
+          0.05,
+          0.02,
+          -0.54,
+          -0.2,
+          -0.24,
+          -0.23,
+          0.06,
+          -0.03,
+          0.0
+        ]
+      },
+      "Energy": {
+        "name": "Energy",
+        "category": "sector",
+        "flag": "\u26a1",
+        "etfs": [
+          "XLE",
+          "VDE"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": -2.74,
+        "flow_1w_bn": 1.17,
+        "flow_4w_bn": -1.45,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          -0.91,
+          -1.71,
+          0.95,
+          -0.75,
+          5.76,
+          -2.87,
+          0.18,
+          -2.17,
+          -3.04,
+          0.83,
+          2.32,
+          0.12
+        ]
+      },
+      "Nat. Resources": {
+        "name": "Nat. Resources",
+        "category": "sector",
+        "flag": "\u26cf",
+        "etfs": [
+          "XME",
+          "GNR"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": 0.31,
+        "flow_1w_bn": 0.17,
+        "flow_4w_bn": 0.25,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          -0.26,
+          0.33,
+          0.02,
+          -0.11,
+          0.22,
+          -0.23,
+          0.07,
+          -0.01,
+          -0.15,
+          0.16,
+          0.28,
+          0.06
+        ]
+      },
+      "Healthcare": {
+        "name": "Healthcare",
+        "category": "sector",
+        "flag": "\ud83c\udfe5",
+        "etfs": [
+          "XLV",
+          "VHT"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": 6.34,
+        "flow_1w_bn": -0.62,
+        "flow_4w_bn": -3.8,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          0.35,
+          0.95,
+          -0.41,
+          2.67,
+          5.79,
+          -3.16,
+          3.22,
+          -1.17,
+          -0.84,
+          -1.6,
+          0.78,
+          -0.93
+        ]
+      },
+      "Financials": {
+        "name": "Financials",
+        "category": "sector",
+        "flag": "\ud83c\udfe6",
+        "etfs": [
+          "XLF",
+          "VFH"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": 4.68,
+        "flow_1w_bn": -0.84,
+        "flow_4w_bn": -0.79,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          -1.35,
+          -0.03,
+          -2.68,
+          -1.17,
+          3.51,
+          -1.89,
+          5.03,
+          -0.49,
+          -2.15,
+          0.51,
+          3.38,
+          -1.18
+        ]
+      },
+      "Industrials": {
+        "name": "Industrials",
+        "category": "sector",
+        "flag": "\ud83c\udfed",
+        "etfs": [
+          "XLI",
+          "VIS"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": 1.36,
+        "flow_1w_bn": -0.66,
+        "flow_4w_bn": -0.97,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          -0.85,
+          0.69,
+          0.51,
+          0.31,
+          2.86,
+          -1.92,
+          1.1,
+          -0.09,
+          -1.14,
+          0.61,
+          0.36,
+          -0.85
+        ]
+      },
+      "Real Estate": {
+        "name": "Real Estate",
+        "category": "sector",
+        "flag": "\ud83c\udfe2",
+        "etfs": [
+          "XLRE",
+          "VNQ"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": 0.38,
+        "flow_1w_bn": -0.01,
+        "flow_4w_bn": -0.77,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          0.47,
+          0.04,
+          -0.26,
+          -0.01,
+          0.32,
+          -0.82,
+          -0.35,
+          0.02,
+          -0.11,
+          0.04,
+          -0.06,
+          -0.27
+        ]
+      }
+    },
+    "asset": {
+      "US Equity": {
+        "name": "US Equity",
+        "category": "asset",
+        "flag": "\ud83d\udcc8",
+        "etfs": [
+          "SPY",
+          "IVV",
+          "VTI"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": 85.0,
+        "flow_1w_bn": 29.83,
+        "flow_4w_bn": -42.05,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          -57.77,
+          -15.66,
+          -12.67,
+          10.64,
+          102.9,
+          -28.28,
+          115.86,
+          11.45,
+          -60.06,
+          -18.27,
+          62.47,
+          -12.85
+        ]
+      },
+      "Intl Equity": {
+        "name": "Intl Equity",
+        "category": "asset",
+        "flag": "\ud83c\udf0d",
+        "etfs": [
+          "VEA",
+          "EFA"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": 11.05,
+        "flow_1w_bn": 1.25,
+        "flow_4w_bn": 0.55,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          -0.18,
+          -2.1,
+          -1.2,
+          0.25,
+          3.72,
+          -1.83,
+          4.61,
+          0.7,
+          -0.89,
+          0.3,
+          2.18,
+          0.14
+        ]
+      },
+      "EM Equity": {
+        "name": "EM Equity",
+        "category": "asset",
+        "flag": "\ud83c\udf0f",
+        "etfs": [
+          "EEM",
+          "VWO",
+          "IEMG"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": 13.65,
+        "flow_1w_bn": -0.23,
+        "flow_4w_bn": -4.39,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          -1.88,
+          -0.51,
+          0.1,
+          3.85,
+          7.05,
+          -0.11,
+          3.26,
+          2.45,
+          -3.55,
+          -0.14,
+          0.41,
+          -0.32
+        ]
+      },
+      "Bond": {
+        "name": "Bond",
+        "category": "asset",
+        "flag": "\ud83d\udcc4",
+        "etfs": [
+          "AGG",
+          "BND",
+          "IEF"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": 3.09,
+        "flow_1w_bn": 0.36,
+        "flow_4w_bn": -0.14,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          0.69,
+          -0.49,
+          -1.16,
+          -0.2,
+          0.9,
+          -2.56,
+          -1.0,
+          0.07,
+          0.45,
+          1.26,
+          0.13,
+          0.05
+        ]
+      },
+      "Gold": {
+        "name": "Gold",
+        "category": "asset",
+        "flag": "\ud83e\udd47",
+        "etfs": [
+          "GLD",
+          "IAU"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": -2.43,
+        "flow_1w_bn": -3.48,
+        "flow_4w_bn": -10.12,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          -2.79,
+          -0.08,
+          2.36,
+          2.53,
+          1.3,
+          1.07,
+          6.38,
+          1.21,
+          0.34,
+          -3.39,
+          -5.95,
+          -1.92
+        ]
+      },
+      "Bitcoin ETF": {
+        "name": "Bitcoin ETF",
+        "category": "asset",
+        "flag": "\u20bf",
+        "etfs": [
+          "IBIT",
+          "FBTC"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": 10.3,
+        "flow_1w_bn": -2.23,
+        "flow_4w_bn": 7.59,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          -2.01,
+          -1.81,
+          0.2,
+          2.43,
+          1.72,
+          0.33,
+          4.25,
+          0.92,
+          9.63,
+          2.51,
+          -3.88,
+          -0.63
+        ]
+      },
+      "Money Market": {
+        "name": "Money Market",
+        "category": "asset",
+        "flag": "\ud83d\udcb5",
+        "etfs": [
+          "SHV",
+          "BIL"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": 2.43,
+        "flow_1w_bn": 1.12,
+        "flow_4w_bn": -1.11,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          -2.49,
+          -1.4,
+          1.92,
+          -0.89,
+          1.07,
+          -1.4,
+          1.86,
+          -0.45,
+          0.15,
+          -0.92,
+          -0.87,
+          0.98
+        ]
+      }
+    },
+    "theme": {
+      "AI / Tech": {
+        "name": "AI / Tech",
+        "category": "theme",
+        "flag": "\ud83e\udd16",
+        "etfs": [
+          "BOTZ",
+          "AIQ",
+          "CHAT"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": 0.35,
+        "flow_1w_bn": -0.02,
+        "flow_4w_bn": -0.64,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          -0.03,
+          0.21,
+          0.22,
+          -0.05,
+          0.32,
+          -0.23,
+          0.43,
+          0.02,
+          -0.19,
+          -0.26,
+          -0.08,
+          0.0
+        ]
+      },
+      "Robotics": {
+        "name": "Robotics",
+        "category": "theme",
+        "flag": "\ud83e\uddbe",
+        "etfs": [
+          "BOTT",
+          "ROBO"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": -0.01,
+        "flow_1w_bn": 0.01,
+        "flow_4w_bn": -0.02,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          -0.01,
+          0.01,
+          0.0,
+          0.0,
+          0.01,
+          0.0,
+          0.02,
+          0.0,
+          -0.01,
+          -0.01,
+          0.01,
+          0.0
+        ]
+      },
+      "Clean Energy": {
+        "name": "Clean Energy",
+        "category": "theme",
+        "flag": "\ud83c\udf31",
+        "etfs": [
+          "ICLN",
+          "QCLN"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": -0.31,
+        "flow_1w_bn": -0.02,
+        "flow_4w_bn": -0.26,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          -0.05,
+          -0.06,
+          -0.07,
+          0.09,
+          0.29,
+          -0.1,
+          -0.13,
+          -0.14,
+          -0.14,
+          -0.07,
+          0.07,
+          -0.02
+        ]
+      },
+      "Cybersecurity": {
+        "name": "Cybersecurity",
+        "category": "theme",
+        "flag": "\ud83d\udd10",
+        "etfs": [
+          "HACK",
+          "CIBR"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": 2.27,
+        "flow_1w_bn": 0.49,
+        "flow_4w_bn": 1.31,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          0.09,
+          0.53,
+          0.06,
+          -0.02,
+          0.24,
+          -0.53,
+          0.59,
+          -0.18,
+          0.89,
+          0.28,
+          0.22,
+          0.18
+        ]
+      },
+      "Fintech": {
+        "name": "Fintech",
+        "category": "theme",
+        "flag": "\ud83d\udcb3",
+        "etfs": [
+          "FINX",
+          "ARKF"
+        ],
+        "score": NaN,
+        "score_prev": NaN,
+        "score_delta": NaN,
+        "classification": "neutral",
+        "total_flow_bn": 0.03,
+        "flow_1w_bn": -0.03,
+        "flow_4w_bn": -0.04,
+        "price_ret_1m": NaN,
+        "weekly_series": [
+          0.0,
+          0.0,
+          0.0,
+          0.01,
+          0.01,
+          0.01,
+          0.03,
+          0.01,
+          0.02,
+          0.0,
+          -0.03,
+          -0.01
+        ]
+      }
+    }
+  },
+  "alerts": [],
+  "summary": {
+    "surge": 0,
+    "watch": 0,
+    "exit": 0,
+    "neutral": 28
+  }
+}
